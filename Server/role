@@ -1,0 +1,1 @@
+"User created: " . $user- . " with role: " . $user-;
